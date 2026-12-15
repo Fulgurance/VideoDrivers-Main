@@ -18,22 +18,19 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Kernel-Open
     description: Enable open-source kernel modules instead of the proprietary ones
-    active: false
     dependencies:
     kernelDependencies:
 
     name: Settings
     description: Enable settings support
-    active: false
     dependencies:
     kernelDependencies:
 
     name: 32Bits
     description: Enable 32 bits support
-    active: false
     dependencies:
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

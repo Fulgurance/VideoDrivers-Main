@@ -3,7 +3,7 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( argument: "KERNEL_UNAME=#{mainKernelName}",
+        makeSource( arguments: "KERNEL_UNAME=#{mainKernelName}",
                     path: "#{mainWorkDirectoryPath}/#{option("Kernel-Open") ? "kernel-open" : "kernel"}")
     end
 

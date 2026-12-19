@@ -11,9 +11,9 @@ DESCRIPTION
 WEBSITE
     http://www.nvidia.com/
 DEPENDENCIES
-        @GraphicsLibraries-Main:Mesa>=23.1.6
-        @GraphicsLibraries-Main:Libglvnd>=1.7.0
-        @XorgBase-Main:Xorg-Libraries>=0.0.0
+    @GraphicsLibraries-Main:Mesa>=23.1.6
+    @GraphicsLibraries-Main:Libglvnd>=1.7.0
+    @XorgBase-Main:Xorg-Libraries>=0.0.0
 OPTIONS
     name: Kernel-Open
     description: Enable open-source kernel modules instead of the proprietary ones

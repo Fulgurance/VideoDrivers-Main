@@ -14,23 +14,12 @@ DEPENDENCIES
         @GraphicsLibraries-Main:Mesa>=23.1.6
         @GraphicsLibraries-Main:Libglvnd>=1.7.0
         @XorgBase-Main:Xorg-Libraries>=0.0.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Kernel-Open
     description: Enable open-source kernel modules instead of the proprietary ones
-    dependencies:
-    kernelDependencies:
 
     name: Settings
     description: Enable settings support
-    dependencies:
-    kernelDependencies:
 
     name: 32Bits
     description: Enable 32 bits support
-    dependencies:
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

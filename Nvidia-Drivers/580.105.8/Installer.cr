@@ -3,20 +3,20 @@ class Target < ISM::Software
     def build
         super
 
-        makeSource( arguments: "KERNEL_UNAME=#{mainKernelName}",
-                    path: "#{mainWorkDirectoryPath}/#{option("Kernel-Open") ? "kernel-open" : "kernel"}")
+        runMakeCommand( arguments: "KERNEL_UNAME=#{mainKernelName}",
+                    path: "#{sourcePath}/#{option(name: "Kernel-Open") ? "kernel-open" : "kernel"}")
     end
 
     def prepareInstallation
         super
 
-        if !option("32Bits")
-            deleteDirectory("#{mainWorkDirectoryPath}/usr/lib32")
+        if !option(name: "32Bits")
+            deleteDirectory(path: "#{sourcePath}/usr/lib32")
         end
 
-        if !option("Settings")
-            deleteDirectory("#{mainWorkDirectoryPath}/usr/share/applications")
-            deleteDirectory("#{mainWorkDirectoryPath}/usr/share/pixmaps")
+        if !option(name: "Settings")
+            deleteDirectory(path: "#{sourcePath}/usr/share/applications")
+            deleteDirectory(path: "#{sourcePath}/usr/share/pixmaps")
         end
 
     end

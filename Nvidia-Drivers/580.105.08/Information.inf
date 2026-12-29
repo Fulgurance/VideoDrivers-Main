@@ -10,21 +10,14 @@ WEBSITE
     http://www.nvidia.com/
 DEPENDENCIES
     @GraphicsLibraries-Main:Mesa>=23.1.6
-
     @GraphicsLibraries-Main:Libglvnd>=1.7.0
 BUILDDEPENDENCIES
     @GraphicsLibraries-Main:Mesa>=23.1.6
-
     @GraphicsLibraries-Main:Libglvnd>=1.7.0
-
     @Shells-Main:Bash
-
     @ProgrammingTools-Main:Binutils
-
     @Utilities-Main:Coreutils
-
     @ProgrammingTools-Main:Gcc
-
     @ProgrammingTools-Main:Make
 OPTIONS
     name: Kernel-Open
